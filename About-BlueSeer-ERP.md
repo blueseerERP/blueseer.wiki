@@ -16,7 +16,8 @@ BlueSeer is released for free use under the MIT License.   The application and s
 are available for download at github.com.  The development of BlueSeer
 began in 2005, and the latest version 4.3 was released on Sept 9th 2020.</br>
 
-== Functionality ==
+<h1>Functionality</h1>
+
 BlueSeer provides modules for the following generic set of business concepts : 
 * Double Entry General Ledger
 * Cost Accounting
@@ -33,7 +34,7 @@ BlueSeer provides modules for the following generic set of business concepts :
 * Materials Resource Planning (MRP)
 * Human Resources (HR)
 
-== Technology ==
+<h2>Technology</h2>
 BlueSeer ERP is written entirely in Java.  The application is a non-web based
 desktop application that relies heavily on the Java Swing widget
 toolkit/library.  There are currently two database engines available for
