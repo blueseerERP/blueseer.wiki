@@ -1,0 +1,36 @@
+{{Infobox software
+| name = 
+| logo = <!-- Image name is enough. -->
+| logo alt = 
+| logo caption = 
+| screenshot = <!-- Image name is enough. -->
+| screenshot size =
+| screenshot alt = 
+| caption = 
+| collapsible = <!-- Any text here will collapse the screenshot. -->
+| author = 
+| developer = 
+| released = <!-- {{Start date and age|YYYY|MM|DD|df=yes/no}} -->
+| discontinued = <!-- Set to yes if software is discontinued, otherwise omit. -->
+| ver layout = <!-- simple (default) or stacked -->
+| latest release version = 
+| latest release date = <!-- {{Start date and age|YYYY|MM|DD|df=yes/no}} -->
+| latest preview version = 
+| latest preview date = <!-- {{Start date and age|YYYY|MM|DD|df=yes/no}} -->
+| repo = <!-- {{URL|example.org}} -->
+| programming language = 
+| engine = <!-- or engines -->
+| operating system = 
+| platform = 
+| included with = 
+| size = 
+| language = 
+| language count = <!-- Number only -->
+| language footnote = 
+| genre = 
+| license = 
+| alexa = 
+| website = <!-- {{URL|example.org}} -->
+| standard = 
+| AsOf = 
+}}
