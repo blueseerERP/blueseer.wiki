@@ -14,7 +14,7 @@ extendable while providing generic functionality that is typically observed in
 most manufacturing environments.   
 BlueSeer is released for free use under the MIT License.   The application and source code
 are available for download at github.com.  The development of BlueSeer
-began in 2005, and the latest version 4.3 was released on Sept 9th 2020.</br>
+began in 2005, and the latest 'stable' release of version 4.3 was released on Sept 9th 2020.</br>
 
 <h1>Functionality</h1>
 
