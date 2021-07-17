@@ -1,6 +1,6 @@
 <img class="logo" width="100px" height="100px" src="https://www.blueseer.com/img/bs.png" alt="Free ERP">
 <h3>Developer: Terry Vaughn</h3>
-<h3>latest release version: 4.2</h3>
+<h3>latest release version: 5.2</h3>
 <h3>latest release date: 2021-07-06</h3>
 <h3>programming language: Java programming language</h3> 
 <h3>operating system: Cross-Platform</h3>
